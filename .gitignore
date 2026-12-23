@@ -1,0 +1,32 @@
+# Local reading material and generated files
+private/
+manuscripts/
+references/
+panels/
+exports/
+*.epub
+*.cbz
+*.cbr
+*.pdf
+*.jsonl
+scene.json
+score.md
+
+# Model files and local caches
+models/
+.cache/
+*.safetensors
+*.ckpt
+*.gguf
+*.onnx
+
+# Local environment
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+.next/
+.DS_Store
