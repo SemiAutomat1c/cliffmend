@@ -2,7 +2,7 @@
   <img src="docs/images/cliffmend.png" width="246" alt="Cliffmend" />
 </p>
 
-<h1 align="center">Read past the last panel.</h1>
+<h1 align="center">Read past the&nbsp;last&nbsp;panel.</h1>
 
 <p align="center">
   Cliffmend is a local-first experiment in turning novel chapters into vertical comics.
@@ -10,8 +10,8 @@
 
 <p align="center">
   <a href="#how-it-works">Workflow</a> &nbsp;·&nbsp;
-  <a href="docs/pilot.md">Eight-panel pilot</a> &nbsp;·&nbsp;
-  <a href="#project-status">Project status</a>
+  <a href="docs/pilot.md">Storyboard</a> &nbsp;·&nbsp;
+  <a href="#project-status">Status</a>
 </p>
 
 ---
